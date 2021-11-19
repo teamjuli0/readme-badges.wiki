@@ -14,7 +14,7 @@ Menu&nbsp;Categories&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 
  
 
-Technologies&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Click&nbsp;Headers&nbsp;for&nbsp;Markdown&nbsp;or&nbsp;Copy&nbsp;Image&nbsp;URL
+Technologies&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Click&nbsp;Headers&nbsp;for&nbsp;Markdown&nbsp;or&nbsp;Copy&nbsp;Image&nbsp;URL
 ------------ | -------------
 <a href="https://badges.juliovaldez.dev/clipboard/technologies/assembly"><img id="assembly-badge" src="https://github.com/teamjuli0/readme-badges/blob/main/themes/clean-dark/technologies/assembly.png?raw=true" height="27"></a> | `https://github.com/teamjuli0/readme-badges/blob/main/themes/clean-dark/technologies/assembly.png?raw=true`
 <a href="https://badges.juliovaldez.dev/clipboard/technologies/bootstrap"><img id="bootstrap-badge" src="https://github.com/teamjuli0/readme-badges/blob/main/themes/clean-dark/technologies/bootstrap.png?raw=true" height="27"></a> | `https://github.com/teamjuli0/readme-badges/blob/main/themes/clean-dark/technologies/bootstrap.png?raw=true`
